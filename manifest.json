@@ -24,20 +24,5 @@
       "purpose": "any"
     }
   ]
-   "screenshots": [
-    {
-      "src": "./screenshots/spreads.png",
-      "sizes": "917x2048",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "Choose from 4 Tarot spreads including Wirth Cross and Ben-Dov methods"
-    },
-    {
-      "src": "./screenshots/encyclopedia.png",
-      "sizes": "917x2048",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "Browse the Tarot de Marseille and Rider-Waite-Smith Encyclopedia"
-    }
-  ]
+   
 }
